@@ -22,3 +22,9 @@ Data and analysis attribution goes to [Hudl StatsBomb](https://github.com/hudl/o
 ## Evaluation limits
 
 The experiment uses a stratified shot-level split. Shots from a match can appear in both partitions and the holdout informed model selection. A grouped match split and a separate final test set would better estimate generalization to unseen matches.
+
+## Technical walkthrough
+
+![Architecture and verification diagram](docs/architecture.png)
+
+[Read the implementation and verification notes](docs/technical-notes.md).
