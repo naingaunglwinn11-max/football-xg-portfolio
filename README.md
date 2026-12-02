@@ -28,3 +28,7 @@ The experiment uses a stratified shot-level split. Shots from a match can appear
 ![Architecture and verification diagram](docs/architecture.png)
 
 [Read the implementation and verification notes](docs/technical-notes.md).
+
+## Academic report excerpts
+
+The [selected original report pages](docs/academic-report-excerpts.pdf) cover data preparation, feature engineering, model comparison and error analysis. The report preserves the historical discussion. Use the [verification record](VERIFICATION.md) for the separately reproduced scores and evaluation limitations.
